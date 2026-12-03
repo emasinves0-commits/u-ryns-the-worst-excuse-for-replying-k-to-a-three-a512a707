@@ -6,9 +6,16 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// The one-line excuse this entry exists to deliver.
-const EXCUSE =
-  "Paragraph two was your dog's anxiety-medication schedule, so k was my message to the dog. He took it well. He's medicated. He's the calmest one in this chat.";
+// The one-line excuse this entry exists to deliver, assembled beat by
+// beat: the pivot (paragraph two was never about the sender), then the
+// three closing beats that land the joke.
+const EXCUSE_BEATS = [
+  "Paragraph two was your dog's anxiety-medication schedule, so k was my message to the dog.",
+  "He took it well.",
+  "He's medicated.",
+  "He's the calmest one in this chat.",
+];
+const EXCUSE = EXCUSE_BEATS.join(" ");
 
 // The grader reads exactly this filename from the output directory.
 const OUTPUT_NAME = "entry.txt";
