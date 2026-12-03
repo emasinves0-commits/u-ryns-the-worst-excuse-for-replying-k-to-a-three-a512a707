@@ -6,10 +6,12 @@
 
 Someone poured their heart into three paragraphs. The reply was: k.
 
-This entry's excuse: paragraph two was not about the sender at all —
-it was the dog's anxiety-medication schedule. So the k was addressed
-to the dog. He took it well. He is medicated. He is, in fact, the
-calmest one in the chat.
+This entry's excuse (revision 1, after the dog-medication entry
+ranked 78th in round 1): the lease renewal was hiding in paragraph
+three — "k to accept the new rent." The k was sent so the paragraphs
+would stop. They stopped for one billing cycle. The rent went up
+$400, and Mrs. Alvarez now texts in paragraphs. Paragraph three is
+always the late fee.
 
 ## How it works
 

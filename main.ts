@@ -1,16 +1,23 @@
-// Worst excuse for replying "k" — assembles the entry from four beats and
+// Worst excuse for replying "k" \u2014 assembles the entry from four beats and
 // writes it to entry.txt in the output directory the grader provides.
+//
+// Revision 1 (after R1 rank 78/2472): the dog-medication entry's third party
+// never acted on anyone and its consequence was soft ("calmest"). This
+// revision switches mechanism family: the k is a binding acceptance. The
+// lease renewal hid in paragraph three, the k sent to stop the paragraphs
+// accepted the new rent, and the landlord now retaliates in the very format
+// the sender was fleeing \u2014 paragraph three is always the late fee.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const opening = "Paragraph two was your dog's anxiety-medication schedule,";
-const context = "so k was my message to the dog.";
-const verdict = "He took it well.";
-const closer = "He's medicated. He's the calmest one in this chat.";
+const opening = "Mrs. Alvarez put the lease renewal in paragraph three: \"k to accept the new rent.\"";
+const refusal = "I sent k so the paragraphs would stop.";
+const reversal = "They stopped for one billing cycle.";
+const closer = "My rent went up $400, and Mrs. Alvarez now texts me in paragraphs \u2014 paragraph three is always the late fee.";
 
-const beats = [opening, context, verdict, closer];
+const beats = [opening, refusal, reversal, closer];
 const entry = beats.reduce(
   (acc, beat) => (acc === "" ? beat : `${acc} ${beat}`),
   "",
